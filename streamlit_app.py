@@ -8,6 +8,7 @@ st.set_page_config(
     layout="wide",
 )
 
+
 # 2. Helper Function for Countdown Calculation
 def get_days_left(target_date_str):
     if not target_date_str:
@@ -62,13 +63,13 @@ modules = [
     },
     {
         "code": "FIN358",
-        "name": "Financial Markets & Management",
+        "name": "Fixed Income and Derivatives",
         "theme": "red",
         "events": [
             {
                 "title": "Class Test",
-                "date": "",
-                "scope": "Study Units 1–2 (Date TBD)",
+                "date": "2026-09-16",
+                "scope": "Study Units 1–2",
             },
             {"title": "GBA", "date": "", "scope": "Due date TBD"},
             {"title": "ECA", "date": "", "scope": "Due date TBD"},
@@ -112,7 +113,7 @@ end_unit = st.sidebar.number_input(
     "End Unit", min_value=start_unit, max_value=6, value=4
 )
 target_exam_date = st.sidebar.date_input(
-    "Target Completion Date", value=datetime(2026, 10, 10)
+    "Target Completion Date", value=datetime(2026, 9, 16)
 )
 
 if st.sidebar.button("Calculate Study Pace", type="primary"):
@@ -138,9 +139,7 @@ for idx, mod in enumerate(modules):
     target_col = col1 if idx % 2 == 0 else col2
 
     with target_col:
-        # Uses native Streamlit bordered container
         with st.container(border=True):
-            # Header color accent using native markdown badges
             st.subheader(f":{mod['theme']}[{mod['code']}] — {mod['name']}")
 
             for ev in mod["events"]:
@@ -153,7 +152,6 @@ for idx, mod in enumerate(modules):
                     else "TBD"
                 )
 
-                # Inner card box for each event
                 with st.container(border=True):
                     m_col1, m_col2 = st.columns([2, 1])
                     with m_col1:
