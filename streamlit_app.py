@@ -95,7 +95,7 @@ modules = [
             },
             {
                 "title": "Final Exam",
-                "date": "2026-10-16",
+                "date": "2026-11-16",
                 "scope": "Study Units 1–6",
             },
         ],
