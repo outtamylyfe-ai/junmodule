@@ -1,6 +1,0 @@
-[project]
-name = "junmodule"
-version = "0.1.0"
-dependencies = [
-    "streamlit>=1.20.0",
-]
