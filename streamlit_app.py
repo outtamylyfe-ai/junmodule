@@ -71,8 +71,16 @@ modules = [
                 "date": "2026-09-16",
                 "scope": "Study Units 1–2",
             },
-            {"title": "GBA", "date": "", "scope": "Due date TBD"},
-            {"title": "ECA", "date": "", "scope": "Due date TBD"},
+            {
+                "title": "GBA Due",
+                "date": "2026-10-21",
+                "scope": "GBA Submission",
+            },
+            {
+                "title": "ECA Due",
+                "date": "2026-11-04",
+                "scope": "ECA Submission",
+            },
         ],
     },
     {
